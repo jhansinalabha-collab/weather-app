@@ -1,0 +1,14 @@
+weather-app/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+├── .gitignore
+│
+├── assets/
+│   ├── icons/
+│   └── images/
+│
+└── screenshots/
+    └── preview.png
